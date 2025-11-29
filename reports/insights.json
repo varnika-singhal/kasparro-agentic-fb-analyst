@@ -1,0 +1,120 @@
+{
+  "query": "Final validation run",
+  "plan": {
+    "query": "Final validation run",
+    "steps": [
+      {
+        "step_id": 1,
+        "agent": "DataAgent",
+        "task": "Load dataset and compute basic KPIs"
+      },
+      {
+        "step_id": 2,
+        "agent": "InsightAgent",
+        "task": "Analyze ROAS trend over time using date"
+      },
+      {
+        "step_id": 3,
+        "agent": "InsightAgent",
+        "task": "Identify top-performing audience segments by ROAS"
+      },
+      {
+        "step_id": 4,
+        "agent": "InsightAgent",
+        "task": "Detect low-CTR campaigns and generate hypotheses"
+      },
+      {
+        "step_id": 5,
+        "agent": "EvaluatorAgent",
+        "task": "Validate hypotheses and assign confidence scores"
+      },
+      {
+        "step_id": 6,
+        "agent": "CreativeAgent",
+        "task": "Generate new creatives for low-CTR campaigns"
+      }
+    ]
+  },
+  "validated_hypotheses": [
+    {
+      "description": "ROAS drop caused by creative fatigue in low-CTR campaigns",
+      "confidence": 0.65
+    },
+    {
+      "description": "Retargeting segments driving strong ROAS",
+      "confidence": 0.8
+    }
+  ],
+  "top_segments_preview": [
+    {
+      "audience_type": "Retargeting",
+      "platform": "Instagram",
+      "country": "IN",
+      "creative_type": "UGC",
+      "spend": 6661.51,
+      "impressions": 5142658,
+      "clicks": 60072.0,
+      "purchases": 1623,
+      "revenue": 54597.56,
+      "avg_ctr": 0.0116176931171724,
+      "avg_cvr": 0.02502520650858538,
+      "avg_roas": 20.952198356721997
+    },
+    {
+      "audience_type": "Retargeting",
+      "platform": "Facebook",
+      "country": "UK",
+      "creative_type": "Carousel",
+      "spend": 3869.66,
+      "impressions": 3109679,
+      "clicks": 40834.0,
+      "purchases": 1221,
+      "revenue": 54245.979999999996,
+      "avg_ctr": 0.014149327584229836,
+      "avg_cvr": 0.029927937464728275,
+      "avg_roas": 19.12347038011012
+    },
+    {
+      "audience_type": "Retargeting",
+      "platform": "Facebook",
+      "country": "UK",
+      "creative_type": "Image",
+      "spend": 8917.3,
+      "impressions": 5062736,
+      "clicks": 66220.0,
+      "purchases": 1601,
+      "revenue": 63401.299999999996,
+      "avg_ctr": 0.014196126868679791,
+      "avg_cvr": 0.02347075865688081,
+      "avg_roas": 18.658693480338012
+    },
+    {
+      "audience_type": "Retargeting",
+      "platform": "Facebook",
+      "country": "US",
+      "creative_type": "Video",
+      "spend": 33527.34,
+      "impressions": 24070425,
+      "clicks": 382215.0,
+      "purchases": 10991,
+      "revenue": 352247.02,
+      "avg_ctr": 0.015442464628213954,
+      "avg_cvr": 0.028495211664310235,
+      "avg_roas": 18.02394792933353
+    },
+    {
+      "audience_type": "Retargeting",
+      "platform": "Instagram",
+      "country": "UK",
+      "creative_type": "UGC",
+      "spend": 4495.68,
+      "impressions": 4176425,
+      "clicks": 55747.0,
+      "purchases": 1523,
+      "revenue": 53020.380000000005,
+      "avg_ctr": 0.013735568521935075,
+      "avg_cvr": 0.029265024573441357,
+      "avg_roas": 17.147630547494966
+    }
+  ]
+}

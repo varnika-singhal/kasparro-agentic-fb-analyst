@@ -1,0 +1,48 @@
+{
+  "generated_from": "reports/insights.json",
+  "num_creatives": 6,
+  "creatives": [
+    {
+      "campaign_name": "Comfort Push",
+      "new_primary_text": "Still compromising on comfort? Upgrade your everyday essentials today.",
+      "headline": "Comfort That Converts",
+      "call_to_action": "Shop Now",
+      "angle": "Comfort + Urgency"
+    },
+    {
+      "campaign_name": "Comfort Push",
+      "new_primary_text": "Thousands have already upgraded their basics. It\u2019s your turn.",
+      "headline": "The Smart Everyday Choice",
+      "call_to_action": "Buy Now",
+      "angle": "Social Proof"
+    },
+    {
+      "campaign_name": "Daily Wear Boost",
+      "new_primary_text": "Still compromising on comfort? Upgrade your everyday essentials today.",
+      "headline": "Comfort That Converts",
+      "call_to_action": "Shop Now",
+      "angle": "Comfort + Urgency"
+    },
+    {
+      "campaign_name": "Daily Wear Boost",
+      "new_primary_text": "Thousands have already upgraded their basics. It\u2019s your turn.",
+      "headline": "The Smart Everyday Choice",
+      "call_to_action": "Buy Now",
+      "angle": "Social Proof"
+    },
+    {
+      "campaign_name": "Festive Sale",
+      "new_primary_text": "Still compromising on comfort? Upgrade your everyday essentials today.",
+      "headline": "Comfort That Converts",
+      "call_to_action": "Shop Now",
+      "angle": "Comfort + Urgency"
+    },
+    {
+      "campaign_name": "Festive Sale",
+      "new_primary_text": "Thousands have already upgraded their basics. It\u2019s your turn.",
+      "headline": "The Smart Everyday Choice",
+      "call_to_action": "Buy Now",
+      "angle": "Social Proof"
+    }
+  ]
+}
